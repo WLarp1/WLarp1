@@ -35,5 +35,3 @@ Most of my work lives in private repos for live products. What I can share is he
 **Activity**
 
 [![Streak](https://streak-stats.demolab.com/?user=WLarp1&theme=transparent&hide_border=true)](https://github.com/WLarp1)
-
-[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=WLarp1&theme=github-compact&hide_border=true&area=true)](https://github.com/WLarp1)

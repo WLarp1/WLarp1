@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="170" viewBox="0 0 860 170">
+  <rect width="860" height="170" rx="12" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="859" height="169" rx="12" fill="none" stroke="#30363d"/>
+  <rect x="0" y="0" width="4" height="170" rx="2" fill="#3fb950"/>
+  <text x="32" y="50" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.3">Carted Proxies</text>
+  <text x="32" y="74" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13">cartedproxies.com</text>
+  <text x="32" y="104" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Residential and ISP proxy store. Proxies are delivered the moment checkout clears,</text>
+  <text x="32" y="125" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">with data plans, discount codes and a Discord-first support flow.</text>
+  <text x="32" y="152" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="0.5">NEXT.JS · TYPESCRIPT · POSTGRES · VERCEL</text>
+  <rect x="732" y="26" width="100" height="26" rx="13" fill="none" stroke="#30363d"/><g transform="translate(746,31)" fill="none" stroke="#9198a1" stroke-width="1.6"><rect x="0" y="6" width="11" height="8.5" rx="1.8" fill="#9198a1" stroke="none"/><path d="M2.6 6.2V4.2a2.9 2.9 0 0 1 5.8 0v2"/></g><text x="764" y="44" fill="#9198a1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1">PRIVATE</text>
+  <circle cx="780" cy="147" r="4" fill="#3fb950"/><text x="832" y="152" text-anchor="end" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1">LIVE</text>
+</svg>
